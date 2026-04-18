@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Ammar Sohail | AI Engineer</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <nav class="navbar">
+        <div class="logo">MAS.</div>
+        <div class="nav-links" id="nav-links">
+            <a href="#about" class="nav-link"><span>01.</span> WHO</a>
+            <a href="#projects" class="nav-link"><span>02.</span> WORK</a>
+            <a href="#github" class="nav-link"><span>03.</span> LIVE</a>
+            <a href="#experience" class="nav-link"><span>04.</span> PATH</a>
+            <a href="#contact" class="nav-link"><span>05.</span> TALK</a>
+        </div>
+        <button id="theme-toggle" type="button" aria-label="Toggle theme">
+            <span class="theme-toggle-mark" aria-hidden="true"></span>
+            <span class="theme-toggle-text" id="themeToggleText">DARK</span>
+        </button>
+        <button class="hamburger" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+    <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="greeting-container">
+                    <span id="greeting" class="greeting-text">HELLO</span>
+                </div>
+                <h1 class="glitch-text" data-text="AMMAR SOHAIL">AMMAR SOHAIL</h1>
+                <p class="hero-subtitle">BUILDING INTELLIGENT SYSTEMS</p>
+                <p class="hero-copy">Portfolio systems with live data, clean logic, and product-focused engineering.</p>
+
+                <div class="scroll-indicator">
+                    <span>SCROLL</span>
+                    <div class="line"></div>
+                </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </section>
+
+        <section id="about" class="section about-section">
+            <div class="section-header reveal-on-scroll">
+                <span class="section-number">01</span>
+                <h2 class="section-title">ABOUT ME</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal-on-scroll">
+                    <p class="large-text">
+                        Computer Science Student at <span class="highlight">KFUPM</span>.<br>
+                        Obsessed with<br>
+                        <span class="highlight">AI</span> & <span class="highlight">Deep Learning</span>.
+                    </p>
+                    <p>
+                        I build software that stays expressive at the UI level and disciplined at the logic level, from AI prototypes to product-facing web experiences.
+                    </p>
+                    <div class="stats-container">
+                        <div class="stat-item">
+                            <span class="stat-number">AI</span>
+                            <span class="stat-label">Aspiring Engineer</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">4+</span>
+                            <span class="stat-label">Portfolio Projects</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">LIVE</span>
+                            <span class="stat-label">GitHub Data</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tech-stack-ticker reveal-on-scroll">
+                    <div class="ticker-wrap">
+                        <div class="ticker-move">
+                            <div class="ticker-group">
+                                <div class="ticker-item">PYTHON</div>
+                                <div class="ticker-item">PYTORCH</div>
+                                <div class="ticker-item">NEXT.JS</div>
+                                <div class="ticker-item">FASTAPI</div>
+                                <div class="ticker-item">TYPESCRIPT</div>
+                                <div class="ticker-item">LANGCHAIN</div>
+                                <div class="ticker-item">OPENCV</div>
+                                <div class="ticker-item">MEDIAPIPE</div>
+                            </div>
+                            <div class="ticker-group" aria-hidden="true">
+                                <div class="ticker-item">PYTHON</div>
+                                <div class="ticker-item">PYTORCH</div>
+                                <div class="ticker-item">NEXT.JS</div>
+                                <div class="ticker-item">FASTAPI</div>
+                                <div class="ticker-item">TYPESCRIPT</div>
+                                <div class="ticker-item">LANGCHAIN</div>
+                                <div class="ticker-item">OPENCV</div>
+                                <div class="ticker-item">MEDIAPIPE</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section projects-section">
+            <div class="section-header reveal-on-scroll">
+                <span class="section-number">02</span>
+                <h2 class="section-title">SELECTED WORKS</h2>
+            </div>
+            <div class="section-intro reveal-on-scroll">
+                <p>Browse portfolio projects and live GitHub repositories with a shared search, filter, and sort pipeline.</p>
+            </div>
+
+            <div class="project-controls reveal-on-scroll" role="search" aria-label="Filter projects">
+                <div class="search-wrap">
+                    <span class="search-icon" aria-hidden="true">FIND</span>
+                    <input type="search" id="project-search" placeholder="Search projects, technologies, or repositories..." aria-label="Search projects and repositories">
+                </div>
+                <div class="control-group">
+                    <label for="project-source">SOURCE</label>
+                    <select id="project-source" class="control-select">
+                        <option value="portfolio">Portfolio</option>
+                        <option value="github">GitHub</option>
+                        <option value="all">All</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label for="project-sort">SORT</label>
+                    <select id="project-sort" class="control-select">
+                        <option value="newest">Newest</option>
+                        <option value="name">Name A-Z</option>
+                    </select>
+                </div>
+                <div class="filter-chips" role="group" aria-label="Filter by category">
+                    <button type="button" class="filter-chip active" data-filter="all">All</button>
+                    <button type="button" class="filter-chip" data-filter="ai">AI / ML</button>
+                    <button type="button" class="filter-chip" data-filter="fullstack">Full Stack</button>
+                    <button type="button" class="filter-chip" data-filter="cv">Computer Vision</button>
+                    <button type="button" class="filter-chip" data-filter="research">Research</button>
+                    <button type="button" class="filter-chip" data-filter="rl">RL</button>
+                </div>
+            </div>
+
+            <p class="projects-meta reveal-on-scroll" id="projectsMeta" aria-live="polite">Loading project explorer...</p>
+            <div class="projects-container" id="projectsGrid" aria-live="polite" aria-atomic="false"></div>
+
+            <div class="projects-empty" id="projectsEmpty" hidden>
+                <p>No items match the current search, source, and category filters.</p>
+                <button type="button" class="reset-filters-btn">Clear filters</button>
+            </div>
+        </section>
+
+        <section id="github" class="section github-section">
+            <div class="section-header reveal-on-scroll">
+                <span class="section-number">03</span>
+                <h2 class="section-title">MY REPOS</h2>
+            </div>
+            <div class="section-intro reveal-on-scroll">
+                <p>Public GitHub profile data and recent repositories fetched at runtime from the GitHub API.</p>
+            </div>
+
+            <div class="github-layout">
+                <article class="github-profile reveal-on-scroll" id="githubProfile" aria-live="polite">
+                    <p class="github-status">Loading GitHub profile...</p>
+                </article>
+                <div class="github-feed reveal-on-scroll">
+                    <div class="github-feed-header">
+                        <h3>RECENT REPOSITORIES</h3>
+                        <p id="githubStatus" class="github-status" aria-live="polite">Loading live repositories...</p>
+                    </div>
+                    <div class="github-repos-grid" id="githubReposGrid"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section experience-section">
+            <div class="section-header reveal-on-scroll">
+                <span class="section-number">04</span>
+                <h2 class="section-title">TIMELINE</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-date">2026</div>
+                    <div class="timeline-content">
+                        <h3>Teaching Assistant</h3>
+                        <h4>KAUST Academy</h4>
+                        <p>Mentored 120 students in Advanced AI, including segmentation, object detection, and deployment workflows.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-date">2025</div>
+                    <div class="timeline-content">
+                        <h3>AI Summer Student</h3>
+                        <h4>KAUST Academy</h4>
+                        <p>Completed an intensive 8-week program focused on NLP, reinforcement learning, and computer vision systems.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-on-scroll">
+                    <div class="timeline-date">2023</div>
+                    <div class="timeline-content">
+                        <h3>BS Computer Science</h3>
+                        <h4>KFUPM</h4>
+                        <p>Started the degree journey with a focus on AI, product engineering, and applied problem-solving.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <div class="section-header reveal-on-scroll">
+                <span class="section-number">05</span>
+                <h2 class="section-title">CONTACT</h2>
+            </div>
+            <div class="contact-container reveal-on-scroll">
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder=" " autocomplete="name">
+                        <label for="name">NAME</label>
+                        <span class="field-error" id="name-error" role="alert"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder=" " autocomplete="email">
+                        <label for="email">EMAIL</label>
+                        <span class="field-error" id="email-error" role="alert"></span>
+                    </div>
+                    <div class="form-group form-group--select">
+                        <label for="reason" class="form-label-static">REASON</label>
+                        <select id="reason" name="reason" class="form-select">
+                            <option value="general">General</option>
+                            <option value="project">Project Inquiry</option>
+                            <option value="job">Job Opportunity</option>
+                        </select>
+                        <span class="field-error" id="reason-error" role="alert"></span>
+                    </div>
+                    <div class="form-group" id="contextGroup" hidden>
+                        <input type="text" id="context" name="context" placeholder=" " autocomplete="organization">
+                        <label for="context" id="contextLabel">PROJECT / COMPANY</label>
+                        <span class="field-error" id="context-error" role="alert"></span>
+                    </div>
+                    <p class="contact-helper" id="contactHelper" aria-live="polite">General messages need a valid email and at least 10 characters.</p>
+                    <div class="form-group">
+                        <textarea id="message" name="message" required placeholder=" " maxlength="500"></textarea>
+                        <label for="message">MESSAGE</label>
+                        <span class="char-counter" id="char-counter" aria-live="polite">0 / 500</span>
+                        <span class="field-error" id="message-error" role="alert"></span>
+                    </div>
+                    <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+                    <button type="submit" class="submit-btn">
+                        <span class="btn-text">SEND</span>
+                        <div class="btn-bg"></div>
+                    </button>
+                </form>
+                <div class="contact-info">
+                    <a href="mailto:ammar2005sohail@gmail.com" class="contact-link">ammar2005sohail@gmail.com</a>
+                    <p class="contact-copy">For collaborations, internships, and AI product conversations, use the form or connect directly below.</p>
+                    <div class="social-links">
+                        <a href="https://github.com/mar5-a" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GITHUB</a>
+                        <a href="https://www.linkedin.com/in/muhammad-ammar-sohail/" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">LINKEDIN</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>© 2026 MAS. SYSTEM ONLINE.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
